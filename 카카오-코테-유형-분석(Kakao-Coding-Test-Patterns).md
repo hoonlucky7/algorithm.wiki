@@ -25,7 +25,7 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=37527
 
 # 2022 카카오 여름 인턴십 코딩테스트 (2022 KAKAO INTERNSHIP CODING TEST)
 ## 문제 링크)
-https://school.programmers.co.kr/learn/challenges?order=recent&partIds=58464
+https://school.programmers.co.kr/learn/challenges?order=recent&partIds=31236
 
 ## 알고리즘 유형
 자료구조 중요
