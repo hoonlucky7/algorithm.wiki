@@ -20,5 +20,6 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=37527
 * 완전 탐색(Brute Force Search) : 4개
 * 탐욕(Greedy) : 2개
 * 해시(Hash) : 1개
+*
 ![Figure_1](https://github.com/user-attachments/assets/3e48908e-edc1-4ff3-b44a-259c94e42d83)
 
