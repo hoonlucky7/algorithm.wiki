@@ -8,6 +8,7 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=25448
 * 해시(Hash) : 2개
 * 기초 수학(Math) : 소수, 진법 변환 1개
 * 누적합 기법(Prefix Sum) : 1개
+*
 ![2022_kakao_coding_test](https://github.com/user-attachments/assets/060e2441-9ac4-47c4-ba43-f86498830a2e)
 
 # 2023 카카오 코딩테스트 (2023 KAKAO CODING TEST)
