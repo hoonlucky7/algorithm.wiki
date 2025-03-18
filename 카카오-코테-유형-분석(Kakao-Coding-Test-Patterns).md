@@ -23,6 +23,20 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=37527
 *
 ![Figure_1](https://github.com/user-attachments/assets/3e48908e-edc1-4ff3-b44a-259c94e42d83)
 
+# 2022 카카오 여름 인턴십 코딩테스트 (2022 KAKAO INTERNSHIP CODING TEST)
+## 문제 링크)
+https://school.programmers.co.kr/learn/challenges?order=recent&partIds=58464
+
+## 알고리즘 유형
+자료구조 중요
+* Queue : 2개
+* Graph : 1개
+* Hash : 1개
+* DP : 1개
+*
+![2022_intern_coding_test](https://github.com/user-attachments/assets/ccc686c6-b13e-4f47-8499-80c50e127f0a)
+
+
 # 2024 카카오 겨울 인턴십 코딩테스트 (2024 KAKAO WINTER INTERNSHIP CODING TEST)
 ## 문제 링크)
 https://school.programmers.co.kr/learn/challenges?order=recent&partIds=58464
