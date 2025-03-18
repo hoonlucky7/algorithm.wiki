@@ -40,7 +40,7 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=31236
 *
 ![2022_intern_coding_test](https://github.com/user-attachments/assets/ccc686c6-b13e-4f47-8499-80c50e127f0a)
 
-예상 합격 기준(인터넷 후기를 참고함) : 3.5 ~ 4솔
+예상 합격 기준(인터넷 후기를 참고함) : 2.5 ~ 3.5솔
 
 # 2024 카카오 겨울 인턴십 코딩테스트 (2024 KAKAO WINTER INTERNSHIP CODING TEST)
 ## 문제 링크)
