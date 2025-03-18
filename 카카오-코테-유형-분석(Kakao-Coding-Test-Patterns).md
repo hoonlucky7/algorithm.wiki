@@ -1,4 +1,4 @@
-# 2022 카카오 신입 공채 1차 온라인(2022 KAKAO BLIND RECRUITMENT)
+# 2022 카카오 코딩테스트 (2022 KAKAO CODING TEST)
 ## 문제 링크)
 https://school.programmers.co.kr/learn/challenges?order=recent&partIds=25448
 
@@ -11,7 +11,7 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=25448
 * 누적합 기법(Prefix Sum) : 1개
 ![output](https://github.com/user-attachments/assets/90e2b8ce-e5c1-46b1-a8cb-12cb6c0e4534)
 
-# 2023 카카오 신입 공채 1차 온라인(2022 KAKAO BLIND RECRUITMENT)
+# 2023 카카오 코딩테스트 (2023 KAKAO CODING TEST)
 ## 문제 링크)
 https://school.programmers.co.kr/learn/challenges?order=recent&partIds=37527
 
