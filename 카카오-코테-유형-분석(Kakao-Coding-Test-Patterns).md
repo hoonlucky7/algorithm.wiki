@@ -8,8 +8,10 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=25448
 * 해시(Hash) : 2개
 * 기초 수학(Math) : 소수, 진법 변환 1개
 * 누적합 기법(Prefix Sum) : 1개
-*
+* 
 ![2022_kakao_coding_test](https://github.com/user-attachments/assets/060e2441-9ac4-47c4-ba43-f86498830a2e)
+
+예상 합격 기준(인터넷 후기를 참고함) : 4.5 솔
 
 # 2023 카카오 코딩테스트 (2023 KAKAO CODING TEST)
 ## 문제 링크)
@@ -22,6 +24,8 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=37527
 * 해시(Hash) : 1개
 *
 ![Figure_1](https://github.com/user-attachments/assets/3e48908e-edc1-4ff3-b44a-259c94e42d83)
+
+예상 합격 기준(인터넷 후기를 참고함) : 4 솔
 
 # 2022 카카오 여름 인턴십 코딩테스트 (2022 KAKAO INTERNSHIP CODING TEST)
 ## 문제 링크)
@@ -36,6 +40,7 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=31236
 *
 ![2022_intern_coding_test](https://github.com/user-attachments/assets/ccc686c6-b13e-4f47-8499-80c50e127f0a)
 
+예상 합격 기준(인터넷 후기를 참고함) : 3.5 ~ 4솔
 
 # 2024 카카오 겨울 인턴십 코딩테스트 (2024 KAKAO WINTER INTERNSHIP CODING TEST)
 ## 문제 링크)
@@ -50,3 +55,4 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=58464
 *
 ![2024_intern_kakao](https://github.com/user-attachments/assets/daec202f-d5ac-4c70-a690-533d59c0017d)
 
+예상 합격 기준(인터넷 후기를 참고함) : 3.5 ~ 4솔
