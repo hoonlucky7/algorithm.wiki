@@ -5,11 +5,10 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=25448
 ## 알고리즘 유형
 완전 탐색, 해시 엄청 중요!!!
 * 완전 탐색(Brute Force) : 3개
-* 해시(Hash) : 1개
-* String, Array : 1개(해시로도 풀이 가능)
+* 해시(Hash) : 2개
 * 기초 수학(Math) : 소수, 진법 변환 1개
 * 누적합 기법(Prefix Sum) : 1개
-![output](https://github.com/user-attachments/assets/90e2b8ce-e5c1-46b1-a8cb-12cb6c0e4534)
+![2022_kakao_coding_test](https://github.com/user-attachments/assets/060e2441-9ac4-47c4-ba43-f86498830a2e)
 
 # 2023 카카오 코딩테스트 (2023 KAKAO CODING TEST)
 ## 문제 링크)
