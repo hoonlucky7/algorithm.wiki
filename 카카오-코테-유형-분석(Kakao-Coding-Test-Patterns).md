@@ -23,6 +23,7 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=37527
 * 탐욕(Greedy) : 1개
 * 해시(Hash) : 1개
 * Simulation : 1개
+
 ![2023_kakao_coding_test](https://github.com/user-attachments/assets/5b2444d9-26a7-4644-90e8-de827a065766)
 
 
