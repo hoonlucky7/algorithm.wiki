@@ -20,10 +20,11 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=37527
 ## 알고리즘 유형
 완전 탐색, 해시 엄청 중요!!!
 * 완전 탐색(Brute Force) : 4개
-* 탐욕(Greedy) : 2개
+* 탐욕(Greedy) : 1개
 * 해시(Hash) : 1개
-*
-![Figure_1](https://github.com/user-attachments/assets/3e48908e-edc1-4ff3-b44a-259c94e42d83)
+* Simulation : 1개
+![2023_kakao_coding_test](https://github.com/user-attachments/assets/5b2444d9-26a7-4644-90e8-de827a065766)
+
 
 예상 합격 기준(인터넷 후기를 참고함) : 4 솔
 
