@@ -8,7 +8,7 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=25448
 * 해시(Hash) : 2개
 * 기초 수학(Math) : 소수, 진법 변환 1개
 * 누적합 기법(Prefix Sum) : 1개
-* 
+
 ![2022_kakao_coding_test](https://github.com/user-attachments/assets/060e2441-9ac4-47c4-ba43-f86498830a2e)
 
 예상 합격 기준(인터넷 후기를 참고함) : 4.5 솔
@@ -39,7 +39,7 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=31236
 * Graph : 1개
 * Hash : 1개
 * DP : 1개
-*
+
 ![2022_intern_coding_test](https://github.com/user-attachments/assets/ccc686c6-b13e-4f47-8499-80c50e127f0a)
 
 예상 합격 기준(인터넷 후기를 참고함) : 2.5 ~ 3.5솔
@@ -54,7 +54,7 @@ https://school.programmers.co.kr/learn/challenges?order=recent&partIds=58464
 * 그래프(Graph) : 1개
 * 해시(Hash) : 1개
 * 동적 계획법(DP) : 1개
-*
+
 ![2024_intern_kakao](https://github.com/user-attachments/assets/daec202f-d5ac-4c70-a690-533d59c0017d)
 
 예상 합격 기준(인터넷 후기를 참고함) : 3.5 ~ 4솔
